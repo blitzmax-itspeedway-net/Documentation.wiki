@@ -1,11 +1,16 @@
+# BlitzMaxNG
+## Documentation
 
-| Introduction | Concepts |
-| First Steps | Standard Modules |
-| Third Party Modules | Tutorials |
+| BlitzMax Documentation |
+| --- |
+| [[Installation]] / [[First Steps]] / [Standard Modules] / [Third Party Modules] | [Tutorials] |
 
+| Basic Concepts |
+| --- |
+| [Variable Types] • [tbx] |
 
-| Basic Concepts | Language |
-| --- | --- |
-| Variable Types | tbx |
+| Language |
+| --- |
+| [Statements] * [Expressions] * Keywords |
 
 
